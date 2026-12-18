@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#173e32" />
+  <meta name="description" content="Al Goud - Trusted supplier of fresh berseem and dried alfalfa for farms and livestock businesses." />
+  <title>Al Goud | Alfalfa & Feed Trading</title>
+  <style>
+    :root{--green:#173e32;--green2:#245744;--gold:#c9a765;--cream:#f7f6f0;--ink:#18251f;--muted:#66736b}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:Arial,"Tahoma",sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+    a{text-decoration:none;color:inherit}.container{width:min(1120px,90%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(23,62,50,.97);color:#fff;backdrop-filter:blur(10px)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-weight:800;letter-spacing:2px;font-size:25px}.brand small{display:block;font-size:9px;letter-spacing:3px;color:#d8c38d;font-weight:500;margin-top:-5px}
+    nav{display:flex;align-items:center;gap:26px;font-size:14px}nav a{opacity:.9}nav a:hover{color:#e1c78f}
+    .actions{display:flex;align-items:center;gap:10px}.lang{border:1px solid #789286;background:transparent;color:#fff;border-radius:30px;padding:9px 14px;cursor:pointer;font-weight:700}
+    .menu{display:none;background:none;border:0;color:white;font-size:25px}
+    .hero{background:linear-gradient(90deg,rgba(10,35,26,.88),rgba(10,35,26,.36)),url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=2000&q=85') center/cover;color:white;min-height:590px;display:flex;align-items:center}
+    .hero-content{max-width:660px;padding:90px 0}.eyebrow{color:#e0c58b;font-weight:700;letter-spacing:2px;font-size:12px;text-transform:uppercase}
+    h1{font-size:clamp(40px,6vw,68px);line-height:1.08;margin:18px 0 20px;letter-spacing:-1.5px}
+    .hero p{font-size:18px;color:#edf2ed;max-width:560px;margin:0 0 30px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;background:var(--gold);color:#17251e;padding:13px 23px;border-radius:4px;font-weight:800;transition:.2s}
+    .btn:hover{transform:translateY(-2px);filter:brightness(1.06)}.btn-outline{background:transparent;border:1px solid #d8e1da;color:white;margin-inline-start:10px}
+    section{padding:86px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 42px}.section-head h2{font-size:34px;color:var(--green);margin:8px 0 12px}.section-head p{color:var(--muted);margin:0}
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.about-photo{min-height:390px;border-radius:6px;background:url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1100&q=85') center/cover}
+    .about-copy h2{font-size:36px;line-height:1.2;color:var(--green);margin:10px 0 18px}.about-copy p{color:var(--muted)}
+    .products{background:var(--cream)}.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;max-width:850px;margin:auto}
+    .card{background:white;border-radius:6px;overflow:hidden;box-shadow:0 12px 35px rgba(20,50,35,.07)}.card img{width:100%;height:245px;object-fit:cover;display:block}
+    .card-body{padding:24px}.card h3{margin:0 0 8px;color:var(--green);font-size:22px}.card p{margin:0;color:var(--muted);font-size:14px}
+    .values{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.value{border:1px solid #e7ebe7;padding:28px 24px;border-radius:5px}.value .num{color:var(--gold);font-size:13px;font-weight:800;letter-spacing:1px}.value h3{color:var(--green);margin:12px 0 8px}.value p{color:var(--muted);font-size:14px;margin:0}
+    .cta{background:var(--green);color:white;text-align:center;padding:76px 20px}.cta h2{font-size:34px;margin:0 0 12px}.cta p{color:#d9e4dc;margin:0 auto 26px;max-width:600px}
+    footer{background:#102d24;color:#d7e1da;padding:28px 0}.footer-row{display:flex;justify-content:space-between;align-items:center;gap:20px;font-size:13px}.footer-brand{font-weight:800;letter-spacing:2px;font-size:19px;color:white}
+    .whatsapp{position:fixed;bottom:22px;right:22px;background:#1fa855;color:white;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;font-size:27px;box-shadow:0 8px 25px #0003;z-index:20}
+    [dir="rtl"] body{text-align:right}[dir="rtl"] nav{direction:rtl}[dir="rtl"] .hero-content{margin-left:auto}[dir="rtl"] .btn-outline{margin-inline-start:0;margin-inline-end:10px}
+    [dir="rtl"] .whatsapp{right:auto;left:22px}
+    @media(max-width:760px){.nav{height:68px}nav{display:none;position:absolute;top:68px;left:0;right:0;background:var(--green);padding:20px 5%;flex-direction:column;align-items:flex-start;gap:18px}nav.open{display:flex}.menu{display:block}.brand{font-size:22px}.hero{min-height:560px}.hero-content{padding:75px 0}.hero p{font-size:16px}.btn{padding:12px 17px;font-size:14px}section{padding:65px 0}.about{grid-template-columns:1fr;gap:28px}.about-photo{min-height:260px;grid-row:1}.cards{grid-template-columns:1fr}.card img{height:220px}.values{grid-template-columns:1fr}.section-head h2,.about-copy h2,.cta h2{font-size:29px}.footer-row{flex-direction:column;text-align:center}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a class="brand" href="#home">AL GOUD<small>FEED TRADING</small></a>
+    <nav id="nav">
+      <a href="#home" data-en="Home" data-ar="الرئيسية">Home</a>
+      <a href="#about" data-en="About Us" data-ar="من نحن">About Us</a>
+      <a href="#products" data-en="Products" data-ar="منتجاتنا">Products</a>
+      <a href="#why" data-en="Why Al Goud" data-ar="لماذا الجود">Why Al Goud</a>
+      <a href="#contact" data-en="Contact" data-ar="تواصل معنا">Contact</a>
+    </nav>
+    <div class="actions"><button class="lang" id="langBtn" type="button">العربية</button><button class="menu" id="menuBtn" aria-label="Open menu">☰</button></div>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="container"><div class="hero-content">
+      <div class="eyebrow" data-en="AL GOUD · FEED TRADING" data-ar="الجود · تجارة الأعلاف">AL GOUD · FEED TRADING</div>
+      <h1 data-en="Quality Feed.<br>Trusted Supply." data-ar="أعلاف بجودة موثوقة،<br>وتوريد يمكنك الاعتماد عليه.">Quality Feed.<br>Trusted Supply.</h1>
+      <p data-en="Your partner for fresh berseem and dried alfalfa supply to farms and livestock businesses." data-ar="شريكك في توريد البرسيم الأخضر الطازج والبرسيم المجفف للمزارع وشركات الإنتاج الحيواني.">Your partner for fresh berseem and dried alfalfa supply to farms and livestock businesses.</p>
+      <a class="btn" href="https://wa.me/201030160085" target="_blank" rel="noopener" data-en="Request a Quote" data-ar="اطلب عرض سعر">Request a Quote</a>
+      <a class="btn btn-outline" href="#products" data-en="Explore Products" data-ar="تعرّف على منتجاتنا">Explore Products</a>
+    </div></div>
+  </section>
+
+  <section id="about"><div class="container about">
+    <div class="about-copy">
+      <div class="eyebrow" data-en="ABOUT AL GOUD" data-ar="عن الجود">ABOUT AL GOUD</div>
+      <h2 data-en="A dependable partner in feed supply" data-ar="شريك موثوق في تجارة وتوريد الأعلاف">A dependable partner in feed supply</h2>
+      <p data-en="Al Goud specializes in trading and supplying berseem and alfalfa products. We aim to build lasting business relationships through dependable supply and clear communication with farms and feed buyers." data-ar="تتخصص الجود في تجارة وتوريد البرسيم ومنتجاته. ونسعى إلى بناء علاقات تجارية طويلة الأمد من خلال توفير الإمدادات الموثوقة والتواصل الواضح مع المزارع ومشتري الأعلاف.">Al Goud specializes in trading and supplying berseem and alfalfa products. We aim to build lasting business relationships through dependable supply and clear communication with farms and feed buyers.</p>
+      <a class="btn" href="https://wa.me/201030160085" target="_blank" rel="noopener" data-en="Talk to Our Team" data-ar="تواصل مع فريقنا">Talk to Our Team</a>
+    </div>
+    <div class="about-photo" role="img" aria-label="Agricultural field"></div>
+  </div></section>
+
+  <section class="products" id="products"><div class="container">
+    <div class="section-head"><div class="eyebrow" data-en="WHAT WE SUPPLY" data-ar="منتجاتنا">WHAT WE SUPPLY</div><h2 data-en="Our Products" data-ar="منتجاتنا">Our Products</h2><p data-en="Feed products to meet the needs of farms and livestock operations." data-ar="منتجات أعلاف تلبي احتياجات المزارع وأنشطة الإنتاج الحيواني.">Feed products to meet the needs of farms and livestock operations.</p></div>
+    <div class="cards">
+      <article class="card"><img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=80" onerror="this.src='https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=80'" alt="Fresh green fodder field"><div class="card-body"><h3 data-en="Fresh Berseem" data-ar="البرسيم الأخضر الطازج">Fresh Berseem</h3><p data-en="Fresh green berseem for farms and livestock feeding requirements." data-ar="برسيم أخضر طازج لتلبية احتياجات المزارع وتغذية الماشية.">Fresh green berseem for farms and livestock feeding requirements.</p></div></article>
+      <article class="card"><img src="https://images.unsplash.com/photo-1592982537447-6f2a6a0b8b8b?auto=format&fit=crop&w=900&q=80" alt="Dried hay bales"><div class="card-body"><h3 data-en="Dried Alfalfa" data-ar="البرسيم المجفف">Dried Alfalfa</h3><p data-en="Dried alfalfa supplied for farms, feed buyers and livestock businesses." data-ar="برسيم مجفف للتوريد إلى المزارع ومشتري الأعلاف وشركات الإنتاج الحيواني.">Dried alfalfa supplied for farms, feed buyers and livestock businesses.</p></div></article>
+    </div>
+  </div></section>
+
+  <section id="why"><div class="container">
+    <div class="section-head"><div class="eyebrow" data-en="THE AL GOUD APPROACH" data-ar="نهج الجود">THE AL GOUD APPROACH</div><h2 data-en="Why Work With Us?" data-ar="لماذا تتعامل مع الجود؟">Why Work With Us?</h2><p data-en="We focus on what matters in feed trading: product, supply and business relationships." data-ar="نركز على أساسيات تجارة الأعلاف: المنتج والتوريد والعلاقات التجارية.">We focus on what matters in feed trading: product, supply and business relationships.</p></div>
+    <div class="values">
+      <div class="value"><div class="num">01</div><h3 data-en="Product Focus" data-ar="تخصص في المنتج">Product Focus</h3><p data-en="Focused on berseem and alfalfa trading and supply." data-ar="تركيز على تجارة وتوريد البرسيم ومنتجاته.">Focused on berseem and alfalfa trading and supply.</p></div>
+      <div class="value"><div class="num">02</div><h3 data-en="Reliable Coordination" data-ar="تنسيق موثوق">Reliable Coordination</h3><p data-en="Clear communication around quantities, availability and delivery requirements." data-ar="تواصل واضح بشأن الكميات والتوافر ومتطلبات التسليم.">Clear communication around quantities, availability and delivery requirements.</p></div>
+      <div class="value"><div class="num">03</div><h3 data-en="Business Partnerships" data-ar="شراكات تجارية">Business Partnerships</h3><p data-en="Building long-term relationships with farms and feed buyers." data-ar="بناء علاقات طويلة الأمد مع المزارع ومشتري الأعلاف.">Building long-term relationships with farms and feed buyers.</p></div>
+    </div>
+  </div></section>
+
+  <section class="cta" id="contact"><div class="container">
+    <div class="eyebrow" data-en="LET'S WORK TOGETHER" data-ar="لنعمل معًا">LET'S WORK TOGETHER</div>
+    <h2 data-en="Looking for a feed supply partner?" data-ar="تبحث عن شريك لتوريد الأعلاف؟">Looking for a feed supply partner?</h2>
+    <p data-en="Contact Al Goud to discuss your requirements, quantities and supply arrangements." data-ar="تواصل مع الجود لمناقشة احتياجاتك والكميات وترتيبات التوريد.">Contact Al Goud to discuss your requirements, quantities and supply arrangements.</p>
+    <a class="btn" href="https://wa.me/201030160085?text=Hello%20Al%20Goud%2C%20I%27m%20interested%20in%20your%20feed%20products." target="_blank" rel="noopener" data-en="Chat on WhatsApp" data-ar="تواصل عبر واتساب">Chat on WhatsApp</a>
+  </div></section>
+</main>
+<footer><div class="container footer-row"><div><div class="footer-brand">AL GOUD</div><span data-en="Alfalfa & Feed Trading" data-ar="تجارة وتوريد البرسيم والأعلاف">Alfalfa & Feed Trading</span></div><div>WhatsApp: +20 103 016 0085</div><div>© <span id="year"></span> Al Goud. <span data-en="All rights reserved." data-ar="جميع الحقوق محفوظة.">All rights reserved.</span></div></div></footer>
+<a class="whatsapp" href="https://wa.me/201030160085" target="_blank" rel="noopener" aria-label="WhatsApp">☏</a>
+<script>
+  const langBtn=document.getElementById('langBtn'), nav=document.getElementById('nav'), menuBtn=document.getElementById('menuBtn');
+  let lang='en';
+  function setLang(next){
+    lang=next;document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';
+    document.querySelectorAll('[data-en]').forEach(el=>{el.innerHTML=el.dataset[lang]});
+    langBtn.textContent=lang==='en'?'العربية':'English';
+  }
+  langBtn.addEventListener('click',()=>setLang(lang==='en'?'ar':'en'));
+  menuBtn.addEventListener('click',()=>nav.classList.toggle('open'));
+  nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+  document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body></html>
